@@ -4,6 +4,8 @@ import br.com.alura.screenmatch.modelos.Episodio;
 import br.com.alura.screenmatch.modelos.Filme;
 import br.com.alura.screenmatch.modelos.Serie;
 
+import java.util.ArrayList;
+
 public class Principal {
     public static void main(String[] args) {
         Filme meuFilme = new Filme();
@@ -50,5 +52,21 @@ public class Principal {
         episodio.setSerie(lost);
         episodio.setTotalVisualizacoes(300);
         filtro.filtra(episodio);
+
+        var filmeDoVinicius = new Filme();
+        filmeDoVinicius.setNome("Watchmen");
+        filmeDoVinicius.setAnoDeLancamento(2009);
+        filmeDoVinicius.avalia(10);
+        filmeDoVinicius.setDiretor("Zack Snyder");
+
+        var filmes = new ArrayList<Filme>();
+
+        filmes.add(meuFilme);
+        filmes.add(outroFilme);
+        filmes.add(filmeDoVinicius);
+
+        System.out.println("Tamanho da lista: " + filmes.size());
+        System.out.println(filmes.get(0).getNome());
+        System.out.println(filmes);
     }
 }
