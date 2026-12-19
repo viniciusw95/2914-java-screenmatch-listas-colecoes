@@ -3,6 +3,7 @@ import br.com.alura.screenmatch.calculos.FiltroRecomendacao;
 import br.com.alura.screenmatch.modelos.Episodio;
 import br.com.alura.screenmatch.modelos.Filme;
 import br.com.alura.screenmatch.modelos.Serie;
+import br.com.alura.screenmatch.modelos.Titulo;
 
 import java.util.ArrayList;
 
@@ -68,5 +69,7 @@ public class Principal {
         System.out.println("Tamanho da lista: " + filmes.size());
         System.out.println(filmes.get(0).getNome());
         System.out.println(filmes);
+
+
     }
 }
